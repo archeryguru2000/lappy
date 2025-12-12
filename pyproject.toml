@@ -1,0 +1,32 @@
+# pyproject.toml
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lappy"
+version = "0.1.0"
+description = "A Python module for generating LaTeX macro definitions for numeric values with various formatting options."
+readme = "README.md"
+authors = [
+    { name = "Chad File", email = "ChadFile@letu.edu" }
+]
+license = { file = "LICENSE" }
+classifiers = [
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
+]
+keywords = ["LaTeX", "printing", "formatting"]
+requires-python = ">=3.8"
+dependencies = [
+    "numpy>=1.21"
+]
+
+[project.urls]
+Homepage = "https://github.com/archeryguru2000/lappy"
+
+[tool.pytest.ini_options]
+minversion = "6.0"
+addopts = "-ra -q"
+testpaths = ["."]
