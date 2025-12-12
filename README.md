@@ -1,6 +1,5 @@
 [![Python CI](https://github.com/archeryguru2000/lappy/actions/workflows/python-ci.yml/badge.svg)](https://github.com/archeryguru2000/lappy/actions/workflows/python-ci.yml)
 [![Python Versions](https://img.shields.io/badge/python-3.8%20|%203.9%20|%203.10%20|%203.11-blue.svg)](https://www.python.org/)
-[![PyPI version](https://badge.fury.io/py/lappy.svg)](https://badge.fury.io/py/lappy)
 [![Documentation Status](https://readthedocs.org/projects/lappy/badge/?version=latest)](https://lappy.readthedocs.io/en/latest/?badge=latest)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![](https://img.shields.io/static/v1?label=Github%20Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86)](https://github.com/sponsors/archeryguru)
